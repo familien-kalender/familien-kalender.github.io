@@ -1,0 +1,8 @@
+[{
+  "relation": ["delegate_permission/common.handle_all_urls"],
+  "target": {
+    "namespace": "android_app",
+    "package_name": "de.familienplaner.app",
+    "sha256_cert_fingerprints": ["91:0C:43:50:ED:6D:EA:3F:C7:DD:1F:E5:43:38:6A:21:45:22:D6:53:A6:CF:3D:02:5F:7F:3B:46:DF:F1:0D:47"]
+  }
+}]
